@@ -1,0 +1,27 @@
+# Carpetas que Unity regenera solo
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Archivos del editor de código
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.tmp
+*.pdb
+
+# Otros
+*.apk
+*.aab
+*.unitypackage
+sysinfo.txt
+.DS_Store
